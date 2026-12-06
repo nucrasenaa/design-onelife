@@ -1,0 +1,31 @@
+[
+ {
+  "shape": "Narrative Workflow",
+  "theme": "Riso",
+  "axes": "light/grotesk-heavy/chromatic-pink",
+  "hero": "Poster",
+  "nav": "masthead",
+  "footer": "colophon block",
+  "imagery": "downloaded product photographs",
+  "photos": [
+   "Wikimedia Commons product photos",
+   "MOO product photos"
+  ],
+  "entry": "Design onelife graphic design studio",
+  "fingerprint": "Left-margin|Asymmetric spans|Hairline|Solid|Tightly cropped to the grid|None",
+  "sections": [
+   "Hero",
+   "Service index",
+   "Featured catalogue",
+   "Catalogue",
+   "Process",
+   "Contact",
+   "Footer"
+  ],
+  "signature": "the misregistered hero poster",
+  "waived": [],
+  "prompt": "A young Thai graphic design studio in Mae Sot offering logo design, stamps, symbols, branding and print media for small businesses",
+  "date": "2026-12-06",
+  "mode": "build"
+ }
+]

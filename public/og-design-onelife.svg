@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Design onelife</title>
+  <desc id="desc">Graphic design and print studio in Mae Sot</desc>
+  <rect width="1200" height="630" fill="#f8f5e9"/>
+  <rect x="0" y="0" width="1200" height="34" fill="#fb329a"/>
+  <rect x="760" y="84" width="300" height="390" fill="#2a54b4"/>
+  <circle cx="905" cy="330" r="142" fill="#fb329a" opacity=".9"/>
+  <text x="76" y="214" fill="#2a54b4" font-family="Arial, sans-serif" font-size="82" font-weight="800">Design</text>
+  <text x="76" y="303" fill="#2a54b4" font-family="Arial, sans-serif" font-size="82" font-weight="800">onelife</text>
+  <text x="80" y="382" fill="#2a54b4" font-family="Georgia, serif" font-size="28">graphic design · print · identity</text>
+  <text x="80" y="526" fill="#2a54b4" font-family="Georgia, serif" font-size="22">แม่สอด จังหวัดตาก</text>
+</svg>
