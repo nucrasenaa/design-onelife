@@ -52,11 +52,11 @@ function ProductDialog({ product, onClose }: { product: Product; onClose: () => 
           <h2 id={titleId}>{product.name}</h2>
           <p className="dialog-english">{product.englishName}</p>
           <dl className="dialog-details">
-            <div><dt>ราคาอ้างอิง</dt><dd>{product.priceLabel}</dd></div>
+            <div><dt>ราคาเดโม</dt><dd>{product.priceLabel}</dd></div>
             <div><dt>รูปแบบ</dt><dd>{product.format}</dd></div>
           </dl>
           <p className="dialog-description">{product.description}</p>
-          <p className="dialog-note">รายการและราคาใช้เป็นข้อมูลตั้งต้นสำหรับเดโม ควรคุยรายละเอียด ขนาด และรอบผลิตกับ Design onelife ก่อนสั่งงานจริง</p>
+          <p className="dialog-note">ราคาถูกปรับให้อยู่ในช่วง ฿300 ถึง ฿2,000 สำหรับเดโม ควรคุยรายละเอียด ขนาด และรอบผลิตกับ Design onelife ก่อนสั่งงานจริง</p>
           <div className="dialog-actions">
             <a className="button button--primary" href={`tel:${company.phone}`}>โทรคุยงาน</a>
             <a className="button button--quiet" href={`mailto:${company.email}?subject=${subject}`}>ส่งอีเมล</a>
@@ -71,7 +71,7 @@ export default function DesignOnelife() {
   const [activeCategory, setActiveCategory] = useState('all');
   const [searchTerm, setSearchTerm] = useState('');
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
-  const [featuredProducts] = useState(products.slice(0, 3));
+  const featuredProducts = products.slice(0, 3);
   const heroProduct = products.find((product) => product.category === 'business-card') || products[0];
 
   const visibleProducts = useMemo(() => {
@@ -145,7 +145,7 @@ export default function DesignOnelife() {
           <div className="container">
             <div className="section-head section-head--split">
               <h2 id="featured-title">ชิ้นที่เริ่มคุยกันได้</h2>
-              <p>เปิดดูราคาอ้างอิง แล้วส่งชื่อรายการที่ชอบมาให้สตูดิโอช่วยปรับเป็นงานของคุณ</p>
+              <p>เปิดดูราคาเดโม แล้วส่งชื่อรายการที่ชอบมาให้สตูดิโอช่วยปรับเป็นงานของคุณ</p>
             </div>
             <div className="featured-grid">
               {featuredProducts.map((product) => <ProductCard key={product.id} product={product} onOpen={setSelectedProduct} featured />)}
@@ -198,7 +198,7 @@ export default function DesignOnelife() {
         <div className="container footer-inner">
           <div className="footer-mast"><span className="wordmark wordmark--footer"><span>design</span><span>onelife</span></span><p>กราฟิกที่อยู่กับธุรกิจไปนานกว่าหนึ่งวัน</p></div>
           <div className="footer-links"><a href="#services">บริการ</a><a href="#catalogue">แคตตาล็อก</a><a href="#contact">ติดต่อ</a></div>
-          <p className="footer-note">ข้อมูลอ้างอิงราคา: <a href="https://infiprint.com/en/pricelist.html">Infi Print</a>, <a href="https://page.line.me/hni4116f">Thai Printing Center</a> และ <a href="https://www.moo.com/us/products">MOO</a> สำหรับทำเดโม · ภาพสินค้า: Wikimedia Commons และ MOO</p>
+          <p className="footer-note">รายการและภาพอ้างอิงจาก <a href="https://infiprint.com/en/pricelist.html">Infi Print</a>, <a href="https://page.line.me/hni4116f">Thai Printing Center</a> และ <a href="https://www.moo.com/us/products">MOO</a>, ราคาเดโมปรับให้อยู่ในช่วง ฿300 ถึง ฿2,000, ภาพสินค้า: Wikimedia Commons และ MOO</p>
         </div>
       </footer>
 
