@@ -119,7 +119,7 @@ export default function DesignOnelife() {
             </div>
             <figure className="hero-poster grained">
               <img src="/products/poster.jpg" alt="โปสเตอร์งานพิมพ์ตัวอย่าง" width="1200" height="900" fetchPriority="high" />
-              <figcaption><strong>งานเริ่มจากกระดาษ</strong><span>ภาพตัวอย่างงานพิมพ์จาก Wikimedia Commons</span></figcaption>
+              <figcaption><strong>งานเริ่มจากกระดาษ</strong><span>ภาพตัวอย่างงานพิมพ์ในแคตตาล็อก</span></figcaption>
               <div className="hero-plate hero-plate--blue">logo<br />stamp<br />print</div>
               <div className="hero-plate hero-plate--pink">01</div>
             </figure>
@@ -156,7 +156,7 @@ export default function DesignOnelife() {
         <section className="catalogue-section" id="catalogue" aria-labelledby="catalogue-title">
           <div className="container">
             <div className="catalogue-head">
-              <div className="section-head"><h2 id="catalogue-title">รายการงานที่หยิบไปต่อได้</h2><p>รวม {products.length} รายการจริงจากแหล่งอ้างอิงงานออกแบบและงานพิมพ์ เพื่อใช้เป็นจุดตั้งต้นของใบเสนอราคา</p></div>
+              <div className="section-head"><h2 id="catalogue-title">รายการงานที่หยิบไปต่อได้</h2><p>รวม {products.length} รายการงานออกแบบและงานพิมพ์ เพื่อใช้เป็นจุดตั้งต้นของใบเสนอราคา</p></div>
               <label className="search-field"><span>ค้นหารายการ</span><input value={searchTerm} onChange={(event) => setSearchTerm(event.target.value)} placeholder="เช่น นามบัตร หรือ flyer" type="search" /></label>
             </div>
             <div className="filter-row" role="group" aria-label="กรองหมวดงาน">
@@ -198,7 +198,7 @@ export default function DesignOnelife() {
         <div className="container footer-inner">
           <div className="footer-mast"><span className="wordmark wordmark--footer"><span>design</span><span>onelife</span></span><p>กราฟิกที่อยู่กับธุรกิจไปนานกว่าหนึ่งวัน</p></div>
           <div className="footer-links"><a href="#services">บริการ</a><a href="#catalogue">แคตตาล็อก</a><a href="#contact">ติดต่อ</a></div>
-          <p className="footer-note">รายการและภาพอ้างอิงจาก <a href="https://infiprint.com/en/pricelist.html">Infi Print</a>, <a href="https://page.line.me/hni4116f">Thai Printing Center</a> และ <a href="https://www.moo.com/us/products">MOO</a>, ราคาเดโมปรับให้อยู่ในช่วง ฿300 ถึง ฿2,000, ภาพสินค้า: Wikimedia Commons และ MOO</p>
+          <p className="footer-note">ออกแบบรายการงานให้เหมาะกับภาพลักษณ์และงบของธุรกิจ</p>
         </div>
       </footer>
 

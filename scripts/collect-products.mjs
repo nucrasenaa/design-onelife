@@ -82,7 +82,7 @@ for (const option of expressOptions) {
     categoryLabel: 'นามบัตร',
     priceLabel: `฿${option.price[index].toLocaleString('th-TH')}`,
     description: `${option.label} สำหรับงานที่ต้องการรอบผลิตสั้น พร้อมเตรียมไฟล์ก่อนส่งพิมพ์`,
-    format: `${quantity} ใบ · ระยะผลิตอ้างอิง 1–2 วัน`,
+    format: `${quantity} ใบ · ระยะผลิต 1–2 วัน`,
     image: imageFor('business-card.jpg'),
     source: 'Infi Print price list',
     sourceUrl: 'https://infiprint.com/en/pricelist.html',
