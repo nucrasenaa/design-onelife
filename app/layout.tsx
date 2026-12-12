@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 import { ogImageHost, siteUrl } from '@/lib/site';
 
-const ogImageUrl = new URL('/og-design-onelife.svg', ogImageHost).toString();
+const ogImageUrl = new URL('/og-image.png', ogImageHost).toString();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
